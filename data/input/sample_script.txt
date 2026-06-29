@@ -1,0 +1,4 @@
+Hey tech creators! This simple automation strategy completely cuts your editing time in half. 
+Here is exactly how it's done.
+First, drop your transcriptions into structured markdown folders.
+The API splits up your script based on scene changes instantly.
